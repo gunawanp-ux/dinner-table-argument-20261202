@@ -6,7 +6,7 @@ Writes the one-line unpopular food opinion to /output/entry.txt.
 
 import os
 
-ENTRY = "Cold pizza, eaten standing at the fridge at midnight, is better than any hot slice served on a plate."
+ENTRY = "Cold pizza, eaten standing at the fridge at midnight, beats any hot slice served on a plate — and if you disagree, you have never been hungry at midnight."
 
 LIMIT = 180
 
